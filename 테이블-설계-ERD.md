@@ -1,6 +1,5 @@
 # ERD
 
-<img width="1182" height="823" alt="image" src="https://github.com/user-attachments/assets/59f5a6ab-3f4d-4e82-921c-a4b975bd280e" />
 
 
 ### DB 설계

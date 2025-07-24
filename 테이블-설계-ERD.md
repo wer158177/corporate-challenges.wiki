@@ -5,9 +5,6 @@
 
 ### DB 설계
 
-ERD 접속 링크 :[https://aquerytool.com/aquerymain/index/?rurl=b42e1526-f593-4d8e-9d0e-b4cc5eb650f8](https://aquerytool.com/aquerymain/index/?rurl=b42e1526-f593-4d8e-9d0e-b4cc5eb650f8)
-
-비밀번호 : jcqnjf
 
 # 회계 거래 자동분류 시스템 ERD 테이블 설계서
 
@@ -223,6 +220,9 @@ CREATE TABLE transaction_log (
 ## ERD 관계도
 
 ### 현재 구조 (과제 버전)
+ERD 접속 링크 :[https://aquerytool.com/aquerymain/index/?rurl=b42e1526-f593-4d8e-9d0e-b4cc5eb650f8](https://aquerytool.com/aquerymain/index/?rurl=b42e1526-f593-4d8e-9d0e-b4cc5eb650f8)
+
+비밀번호 : jcqnjf
 
 ```mermaid
 erDiagram

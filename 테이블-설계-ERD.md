@@ -1,6 +1,7 @@
 # ERD
 
-![image.png](image.png)
+<img width="1182" height="823" alt="image" src="https://github.com/user-attachments/assets/59f5a6ab-3f4d-4e82-921c-a4b975bd280e" />
+
 
 ### DB 설계
 
@@ -288,7 +289,9 @@ erDiagram
 
 ### 미래 확장 구조
 
-![image.png](image%201.png)
+
+<img width="2109" height="977" alt="image 1" src="https://github.com/user-attachments/assets/552d3f50-5a68-4d41-87b3-3d76c6676283" />
+
 
 ERD URL : [https://aquerytool.com/aquerymain/index/?rurl=4fa25a2e-348d-49ba-afc8-b7504a3869f4](https://aquerytool.com/aquerymain/index/?rurl=4fa25a2e-348d-49ba-afc8-b7504a3869f4)
 
